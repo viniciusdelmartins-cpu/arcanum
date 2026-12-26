@@ -1,4 +1,4 @@
-# Caça Maldita
+# Arcanum
 
 Jogo 3D de magia em primeira pessoa que roda no navegador, no computador e no celular. A Fonte da magia se partiu em cinco, seu mestre sumiu na mesma noite, e cabe a você recuperar os pedaços.
 
